@@ -1,0 +1,45 @@
+{
+  "urls": {
+    "legacy": "https://www.google.com",
+    "modern": "https://www.google.com"
+  },
+  "timeouts": {
+    "page_load": 30,
+    "element_wait": 10,
+    "implicit_wait": 5,
+    "script_timeout": 30
+  },
+  "collection_settings": {
+    "scroll_pause": 1,
+    "max_elements_per_type": 50,
+    "iframe_handling": "recursive"
+  },
+  "highlight_colors": {
+    "mismatch": "#ff0000",
+    "warning": "#ffff00",
+    "success": "#00ff00",
+    "info": "#0000ff"
+  },
+  "browser": {
+    "headless": false,
+    "window_size": "1920x1080",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+  },
+  "screenshots": {
+    "enabled": true,
+    "format": "png",
+    "quality": 90,
+    "directory": "./screenshots"
+  },
+  "logging": {
+    "level": "INFO",
+    "file": "./logs/ui_comparison.log",
+    "console": true
+  },
+  "comparison": {
+    "tolerance": 0.1,
+    "ignore_case": true,
+    "ignore_whitespace": true,
+    "max_differences": 100
+  }
+}

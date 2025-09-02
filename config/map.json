@@ -1,0 +1,61 @@
+{
+  "page_name": "Google Search",
+  "url": "https://www.google.com/",
+  "elements": [
+    {
+      "name": "search_box",
+      "type": "input",
+      "selectors": [
+        "input[name='q']",
+        "textarea[name='q']"
+      ]
+    },
+    {
+      "name": "search_button",
+      "type": "button",
+      "selectors": [
+        "input[name='btnK']",
+        "input[type='submit']"
+      ]
+    },
+    {
+      "name": "lucky_button",
+      "type": "button",
+      "selectors": [
+        "input[name='btnI']"
+      ]
+    },
+    {
+      "name": "top_navigation",
+      "type": "nav",
+      "selectors": [
+        "#gbwa",
+        ".gb_Se"
+      ]
+    },
+    {
+      "name": "footer_links",
+      "type": "links",
+      "selectors": [
+        "footer a",
+        "#fsl a"
+      ]
+    },
+    {
+      "name": "google_logo",
+      "type": "image",
+      "selectors": [
+        "img[alt='Google']",
+        "#hplogo"
+      ]
+    },
+    {
+      "name": "search_results",
+      "type": "list",
+      "selectors": [
+        "#search .g",
+        ".tF2Cxc"
+      ]
+    }
+  ]
+}
