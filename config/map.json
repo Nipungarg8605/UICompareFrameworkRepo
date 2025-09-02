@@ -1,60 +1,140 @@
 {
-  "page_name": "Google Search",
-  "url": "https://www.google.com/",
-  "elements": [
+  "page_name": "Fund Center Home",
+  "description": "Comprehensive structure definition for Rates, Baskets, and Valuations page",
+  "meta": {
+    "version": "1.0",
+    "author": "Automation Migration Framework",
+    "last_updated": "2025-09-02"
+  },
+  "sections": [
     {
-      "name": "search_box",
-      "type": "input",
-      "selectors": [
-        "input[name='q']",
-        "textarea[name='q']"
+      "name": "Top Navigation Bar",
+      "type": "navigation",
+      "locator_type": "xpath",
+      "locator_value": "//div[contains(@class, 'top-nav')]",
+      "children": [
+        {
+          "name": "Logo",
+          "type": "image",
+          "locator_type": "xpath",
+          "locator_value": "//img[@alt='Fund Center Logo']"
+        },
+        {
+          "name": "User Profile Dropdown",
+          "type": "menu",
+          "locator_type": "xpath",
+          "locator_value": "//div[@class='user-profile']",
+          "children": [
+            { "name": "Profile", "type": "link" },
+            { "name": "Settings", "type": "link" },
+            { "name": "Logout", "type": "button" }
+          ]
+        }
       ]
     },
     {
-      "name": "search_button",
-      "type": "button",
-      "selectors": [
-        "input[name='btnK']",
-        "input[type='submit']"
+      "name": "Side Navigation Panel",
+      "type": "navigation",
+      "locator_type": "xpath",
+      "locator_value": "//div[@class='navPanel']//li",
+      "children": [
+        { "name": "Fund Center Home", "type": "nav_link" },
+        { "name": "Rates", "type": "nav_link" },
+        { "name": "ETF Basket Rates", "type": "nav_link" },
+        { "name": "ETF Valuation", "type": "nav_link" },
+        { "name": "Masters", "type": "nav_link" },
+        { "name": "Batch Processing", "type": "nav_link" }
       ]
     },
     {
-      "name": "lucky_button",
-      "type": "button",
-      "selectors": [
-        "input[name='btnI']"
+      "name": "Search Panel",
+      "type": "form",
+      "locator_type": "xpath",
+      "locator_value": "//div[@id='searchPanel']",
+      "fields": [
+        {
+          "name": "Search Criteria Input",
+          "type": "input",
+          "locator_type": "xpath",
+          "locator_value": "//input[@name='searchCriteria']"
+        },
+        {
+          "name": "Date Range Selector",
+          "type": "datepicker",
+          "locator_type": "xpath",
+          "locator_value": "//input[@id='dateRange']"
+        },
+        {
+          "name": "Search Button",
+          "type": "button",
+          "locator_type": "xpath",
+          "locator_value": "//input[@value='Search']"
+        },
+        {
+          "name": "Reset Button",
+          "type": "button",
+          "locator_type": "xpath",
+          "locator_value": "//input[@value='Reset']"
+        }
       ]
     },
     {
-      "name": "top_navigation",
-      "type": "nav",
-      "selectors": [
-        "#gbwa",
-        ".gb_Se"
+      "name": "Main Content",
+      "type": "container",
+      "children": [
+        {
+          "name": "Rates Summary Section",
+          "type": "section",
+          "locator_type": "xpath",
+          "locator_value": "//div[@id='ratesSummary']",
+          "children": [
+            {
+              "name": "Rates Summary Table",
+              "type": "table",
+              "locator_type": "xpath",
+              "locator_value": "//table[contains(., 'Rates Summary Information')]"
+            }
+          ]
+        },
+        {
+          "name": "Baskets Summary Section",
+          "type": "section",
+          "locator_type": "xpath",
+          "locator_value": "//div[@id='basketsSummary']",
+          "children": [
+            {
+              "name": "Baskets Summary Table",
+              "type": "table",
+              "locator_type": "xpath",
+              "locator_value": "//table[contains(., 'Baskets Summary Information')]"
+            }
+          ]
+        },
+        {
+          "name": "Valuations Summary Section",
+          "type": "section",
+          "locator_type": "xpath",
+          "locator_value": "//div[@id='valuationsSummary']",
+          "children": [
+            {
+              "name": "Valuations Summary Table",
+              "type": "table",
+              "locator_type": "xpath",
+              "locator_value": "//table[contains(., 'Valuations Summary Information')]"
+            }
+          ]
+        }
       ]
     },
     {
-      "name": "footer_links",
-      "type": "links",
-      "selectors": [
-        "footer a",
-        "#fsl a"
-      ]
-    },
-    {
-      "name": "google_logo",
-      "type": "image",
-      "selectors": [
-        "img[alt='Google']",
-        "#hplogo"
-      ]
-    },
-    {
-      "name": "search_results",
-      "type": "list",
-      "selectors": [
-        "#search .g",
-        ".tF2Cxc"
+      "name": "Footer",
+      "type": "footer",
+      "locator_type": "xpath",
+      "locator_value": "//footer",
+      "children": [
+        { "name": "Contact Us", "type": "link" },
+        { "name": "Terms of Service", "type": "link" },
+        { "name": "Privacy Policy", "type": "link" }
       ]
     }
   ]
